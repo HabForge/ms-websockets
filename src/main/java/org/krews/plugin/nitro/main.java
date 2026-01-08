@@ -39,6 +39,9 @@ public class main extends HabboPlugin implements EventListener {
         Emulator.getConfig().register("ws.nitro.host", "0.0.0.0");
         Emulator.getConfig().register("ws.nitro.port", "2096");
         Emulator.getConfig().register("ws.nitro.ip.header", "");
+        Emulator.getConfig().register("ws.nitro.ssl.enabled", "0");
+        Emulator.getConfig().register("ws.nitro.ssl.crt", "ssl/cert.pem");
+        Emulator.getConfig().register("ws.nitro.ssl.key", "ssl/cert.key");
 
         NetworkChannelInitializer wsChannelHandler = new NetworkChannelInitializer();
         Emulator.getGameServer().getServerBootstrap().childHandler(wsChannelHandler);

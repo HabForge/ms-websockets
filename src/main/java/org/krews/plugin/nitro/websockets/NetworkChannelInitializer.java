@@ -13,7 +13,6 @@ import io.netty.handler.codec.http.websocketx.WebSocketServerProtocolConfig;
 import io.netty.handler.codec.http.websocketx.WebSocketServerProtocolHandler;
 import io.netty.handler.logging.LoggingHandler;
 import io.netty.handler.ssl.SslContext;
-import io.netty.handler.timeout.IdleStateHandler;
 import org.krews.plugin.nitro.websockets.codec.WebSocketCodec;
 import org.krews.plugin.nitro.websockets.handlers.CustomHTTPHandler;
 import org.krews.plugin.nitro.websockets.ssl.SSLCertificateLoader;

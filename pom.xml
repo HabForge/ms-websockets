@@ -23,8 +23,8 @@
     <dependencies>
         <dependency>
             <groupId>com.eu.habbo</groupId>
-            <artifactId>Habbo</artifactId>
-            <version>3.0.0</version>
+            <artifactId>HabForgeServer</artifactId>
+            <version>3.5.5-SNAPSHOT</version>
         </dependency>
     </dependencies>
 </project>
